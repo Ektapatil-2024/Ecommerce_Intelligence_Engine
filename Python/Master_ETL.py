@@ -10,12 +10,12 @@ from datetime import datetime
 # ==========================================
 
 PROJECT_DIR = Path(
-    r"C:\Users\Admin\Desktop\Data Engineer Projects\Ecommerce_Intelligence_Engine"
+    r"C:\Users\Data Engineer Projects\Ecommerce_Intelligence_Engine"
 )
 
 DATA_DIR = PROJECT_DIR / "data" 
 
-SERVER_NAME = "DESKTOP-HOQ1B4J"
+SERVER_NAME = "DESKTOP"
 DATABASE_NAME = "EcommerceDB"
 
 BATCH_SIZE = 2000
